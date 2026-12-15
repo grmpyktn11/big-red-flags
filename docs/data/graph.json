@@ -653,6 +653,16 @@
    "cases": []
   },
   {
+   "id": "p:Karyna Shuliak",
+   "type": "person",
+   "label": "Karyna Shuliak",
+   "name": "Karyna Shuliak",
+   "description": "Belarusian born dentist",
+   "url": "https://en.wikipedia.org/wiki/Karyna_Shuliak",
+   "epstein": true,
+   "cases": []
+  },
+  {
    "id": "p:Kathryn Ruemmler",
    "type": "person",
    "label": "Kathryn Ruemmler",
@@ -691,16 +701,6 @@
    "name": "Kenneth Mapp",
    "description": "American politician (born 1955)",
    "url": "https://en.wikipedia.org/wiki/Kenneth_Mapp",
-   "epstein": true,
-   "cases": []
-  },
-  {
-   "id": "p:Kevin Rudd",
-   "type": "person",
-   "label": "Kevin Rudd",
-   "name": "Kevin Rudd",
-   "description": "Prime Minister of Australia (2007–2010; 2013)",
-   "url": "https://en.wikipedia.org/wiki/Kevin_Rudd",
    "epstein": true,
    "cases": []
   },
@@ -1199,7 +1199,7 @@
    "type": "person",
    "label": "Sam Bankman-Fried",
    "name": "Sam Bankman-Fried",
-   "description": "American criminal (born 1992)",
+   "description": "American entrepreneur and criminal (born 1992)",
    "url": "https://en.wikipedia.org/wiki/Sam_Bankman-Fried",
    "epstein": false,
    "cases": [
@@ -1508,7 +1508,7 @@
    "type": "college",
    "label": "Columbia University",
    "ivy": true,
-   "count": 13
+   "count": 14
   },
   {
    "id": "i:Cornell University",
@@ -1598,13 +1598,6 @@
    "id": "i:Moscow State Institute of International Relations",
    "type": "college",
    "label": "Moscow State Institute of International Relations",
-   "ivy": false,
-   "count": 2
-  },
-  {
-   "id": "i:National Taiwan Normal University",
-   "type": "college",
-   "label": "National Taiwan Normal University",
    "ivy": false,
    "count": 2
   },
@@ -2062,6 +2055,11 @@
    "kind": "college"
   },
   {
+   "source": "p:Karyna Shuliak",
+   "target": "i:Columbia University",
+   "kind": "college"
+  },
+  {
    "source": "p:Lawrence Delson",
    "target": "i:Columbia University",
    "kind": "college"
@@ -2474,16 +2472,6 @@
   {
    "source": "p:Vitaly Churkin",
    "target": "i:Moscow State Institute of International Relations",
-   "kind": "college"
-  },
-  {
-   "source": "p:Andrew Fastow",
-   "target": "i:National Taiwan Normal University",
-   "kind": "college"
-  },
-  {
-   "source": "p:Kevin Rudd",
-   "target": "i:National Taiwan Normal University",
    "kind": "college"
   },
   {
@@ -3169,8 +3157,8 @@
  ],
  "counts": {
   "people_linked": 137,
-  "people_unlinked": 74,
-  "colleges": 43,
+  "people_unlinked": 72,
+  "colleges": 42,
   "frats": 17,
   "clubs": 15,
   "cases": 1

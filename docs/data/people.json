@@ -1,17 +1,17 @@
 {
  "meta": {
-  "generated": "2026-11-30T19:11:26+00:00",
+  "generated": "2026-12-15T01:39:39+00:00",
   "source": "https://en.wikipedia.org/wiki/List_of_people_named_in_the_Epstein_files",
-  "source_revision": 1387915885,
+  "source_revision": 1391561660,
   "member_list_error": null,
   "counts": {
-   "people": 211,
-   "epstein": 153,
+   "people": 209,
+   "epstein": 151,
    "scandal": 59,
    "cornell": 3,
-   "excluded": 7,
+   "excluded": 6,
    "unresolved": 1,
-   "ivy_yes": 62,
+   "ivy_yes": 63,
    "ivy_possible": 0,
    "by_school": {
     "Brown": {
@@ -19,7 +19,7 @@
      "possible": 0
     },
     "Columbia": {
-     "yes": 13,
+     "yes": 14,
      "possible": 0
     },
     "Cornell": {
@@ -995,7 +995,7 @@
       },
       {
        "source": "Wikipedia article text",
-       "text": "In 1973, he enrolled at Harvard University, where he took classes including Math 55 and graduate-level computer science courses, but he dropped out in 1975 to co-found and lead Microsoft.",
+       "text": "In 1973, he enrolled at Harvard University, where he took classes including Math 55 and graduate-level computer science courses, but dropped out in 1975 to co-found and lead Microsoft.",
        "url": "https://en.wikipedia.org/wiki/Bill_Gates"
       },
       {
@@ -3044,35 +3044,6 @@
    ]
   },
   {
-   "name": "Grady Judd",
-   "url": "https://en.wikipedia.org/wiki/Grady_Judd",
-   "qid": "Q50345105",
-   "description": "Sheriff of Polk County, Florida (born 1954)",
-   "documents": [
-    "Emails"
-   ],
-   "epstein": true,
-   "cases": [],
-   "schools": {},
-   "frat": {
-    "status": "no",
-    "orgs": [],
-    "honor_societies": [],
-    "evidence": []
-   },
-   "orgs": [],
-   "education": [
-    "Polk State College",
-    "Lakeland Senior High School",
-    "Rollins College"
-   ],
-   "verified": false,
-   "colleges": [
-    "Polk State College",
-    "Rollins College"
-   ]
-  },
-  {
    "name": "Hardeep Singh Puri",
    "url": "https://en.wikipedia.org/wiki/Hardeep_Singh_Puri",
    "qid": "Q5655835",
@@ -3372,30 +3343,6 @@
    ]
   },
   {
-   "name": "Jean Todt",
-   "url": "https://en.wikipedia.org/wiki/Jean_Todt",
-   "qid": "Q171998",
-   "description": "French motor racing executive (born 1946)",
-   "documents": [],
-   "epstein": true,
-   "cases": [],
-   "schools": {},
-   "frat": {
-    "status": "no",
-    "orgs": [],
-    "honor_societies": [],
-    "evidence": []
-   },
-   "orgs": [],
-   "education": [
-    "EDC Paris Business School"
-   ],
-   "verified": false,
-   "colleges": [
-    "EDC Paris Business School"
-   ]
-  },
-  {
    "name": "Jean-Luc Brunel",
    "url": "https://en.wikipedia.org/wiki/Jean-Luc_Brunel",
    "qid": "Q74631975",
@@ -3445,9 +3392,9 @@
    },
    "orgs": [],
    "education": [
+    "Lafayette High School",
     "Courant Institute School of Mathematics, Computing, and Data Science",
-    "Cooper Union",
-    "Lafayette High School"
+    "Cooper Union"
    ],
    "verified": false,
    "colleges": [
@@ -4015,6 +3962,52 @@
    ]
   },
   {
+   "name": "Karyna Shuliak",
+   "url": "https://en.wikipedia.org/wiki/Karyna_Shuliak",
+   "qid": "Q138351788",
+   "description": "Belarusian born dentist",
+   "documents": [],
+   "epstein": true,
+   "cases": [],
+   "schools": {
+    "Columbia": {
+     "status": "yes",
+     "faculty": false,
+     "evidence": [
+      {
+       "source": "Wikidata (educated at)",
+       "text": "Columbia University",
+       "url": "https://www.wikidata.org/wiki/Q138351788"
+      },
+      {
+       "source": "Wikipedia article text",
+       "text": "Shuliak enrolled to Columbia University College of Dental Medicine (CDM) on February 6, 2012 and graduated in 2015.",
+       "url": "https://en.wikipedia.org/wiki/Karyna_Shuliak"
+      },
+      {
+       "source": "Wikipedia article text",
+       "text": "Shuliak had not completed her studies at Belarusian State University, which made the admission to Columbia University's College of Dental Medicine (CDM) complicated.",
+       "url": "https://en.wikipedia.org/wiki/Karyna_Shuliak"
+      }
+     ]
+    }
+   },
+   "frat": {
+    "status": "no",
+    "orgs": [],
+    "honor_societies": [],
+    "evidence": []
+   },
+   "orgs": [],
+   "education": [
+    "Columbia University"
+   ],
+   "verified": false,
+   "colleges": [
+    "Columbia University"
+   ]
+  },
+  {
    "name": "Kathryn Ruemmler",
    "url": "https://en.wikipedia.org/wiki/Kathryn_Ruemmler",
    "qid": "Q6377116",
@@ -4263,32 +4256,6 @@
     "Harvard University",
     "University of the Virgin Islands",
     "John F. Kennedy School of Government"
-   ]
-  },
-  {
-   "name": "Kevin Rudd",
-   "url": "https://en.wikipedia.org/wiki/Kevin_Rudd",
-   "qid": "Q43135",
-   "description": "Prime Minister of Australia (2007–2010; 2013)",
-   "documents": [],
-   "epstein": true,
-   "cases": [],
-   "schools": {},
-   "frat": {
-    "status": "no",
-    "orgs": [],
-    "honor_societies": [],
-    "evidence": []
-   },
-   "orgs": [],
-   "education": [
-    "Yale-China Chinese Language Center",
-    "National Taiwan Normal University"
-   ],
-   "verified": false,
-   "colleges": [
-    "Yale-China Chinese Language Center",
-    "National Taiwan Normal University"
    ]
   },
   {
@@ -5538,9 +5505,9 @@
     }
    ],
    "education": [
-    "Birmingham High School",
     "The Wharton School",
-    "University of California, Berkeley"
+    "University of California, Berkeley",
+    "Birmingham High School"
    ],
    "verified": true,
    "note": "Member at UC Berkeley.",
@@ -7188,7 +7155,7 @@
    "name": "Sam Bankman-Fried",
    "url": "https://en.wikipedia.org/wiki/Sam_Bankman-Fried",
    "qid": "Q106543540",
-   "description": "American criminal (born 1992)",
+   "description": "American entrepreneur and criminal (born 1992)",
    "documents": [],
    "epstein": false,
    "cases": [
@@ -7693,19 +7660,19 @@
    },
    "orgs": [],
    "education": [
+    "Virginia Tech College of Architecture and Urban Studies",
     "Benedictine High School",
     "Walsh School of Foreign Service",
     "Virginia Tech",
     "Harvard Business School",
-    "Harvard University",
-    "Virginia Tech College of Architecture and Urban Studies"
+    "Harvard University"
    ],
    "verified": false,
    "colleges": [
     "Harvard University",
+    "Virginia Tech College of Architecture and Urban Studies",
     "Georgetown University",
-    "Virginia Tech",
-    "Virginia Tech College of Architecture and Urban Studies"
+    "Virginia Tech"
    ]
   },
   {
@@ -8076,15 +8043,15 @@
    },
    "orgs": [],
    "education": [
-    "University of Southern California",
     "University of San Diego School of Law",
-    "USC Gould School of Law"
+    "USC Gould School of Law",
+    "University of Southern California"
    ],
    "verified": false,
    "colleges": [
-    "University of Southern California",
     "University of San Diego School of Law",
-    "USC Gould School of Law"
+    "USC Gould School of Law",
+    "University of Southern California"
    ]
   },
   {
@@ -8212,13 +8179,13 @@
    },
    "orgs": [],
    "education": [
-    "La Salle University",
-    "St John's College"
+    "St John's College",
+    "La Salle University"
    ],
    "verified": false,
    "colleges": [
-    "La Salle University",
-    "St John's College"
+    "St John's College",
+    "La Salle University"
    ]
   },
   {
